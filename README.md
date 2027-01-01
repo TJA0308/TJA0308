@@ -34,7 +34,7 @@ I like building things that help the people around me, and then checking whether
 [Live app](https://jobfit-ai-u9cgsvbwqbduxbhfpbsbls.streamlit.app/) | [Code](https://github.com/TJA0308/jobfit-ai) | Python, Streamlit, FastAPI, TypeScript
 
 <a href="https://jobfit-ai-u9cgsvbwqbduxbhfpbsbls.streamlit.app/">
-  <img src="https://raw.githubusercontent.com/TJA0308/jobfit-ai/HEAD/docs/assets/demo-preview.gif" alt="Animated command-line output on fictional resumes: rankings, an exact resume excerpt and a requirement with no evidence" width="800">
+  <img src="https://raw.githubusercontent.com/TJA0308/jobfit-ai/HEAD/docs/assets/app-evidence.jpg" alt="The app matching a job requirement to an exact sentence in a fictional resume" width="680">
 </a>
 
 ## Bull vs. Bear
