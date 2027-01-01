@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-label="Reading a notes file is allowed, reading a secrets file is blocked, and writing a file asks a person.">
+<style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.g{transform-box:fill-box;transform-origin:left center;animation:grow 7s ease-out infinite both}
+.p{animation:pop 7s ease-out infinite both}
+@keyframes grow{0%{transform:scaleX(.04)}16%,100%{transform:none}}
+@keyframes pop{0%{opacity:0}10%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.g,.p{animation:none}}</style>
+<rect width="480" height="300" rx="14" fill="#2a1e47"/>
+<text x="28" y="52" font-size="30" font-weight="700" fill="#fff" text-anchor="start" >AgentGuard</text>
+<text x="28" y="86" font-size="19" font-weight="400" fill="#c9d4e3" text-anchor="start" >Rules decide, not the model</text><g class="p" style="animation-delay:0s"><text x="28" y="142" font-size="19" font-weight="400" fill="#e6edf3" text-anchor="start" style="font-family:Consolas,Menlo,monospace">read notes.txt</text><rect x="338" y="115" width="114" height="40" rx="20" fill="#7ee081"/><text x="395" y="142" font-size="19" font-weight="700" fill="#14101f" text-anchor="middle" >allow</text></g><g class="p" style="animation-delay:0.8s"><text x="28" y="202" font-size="19" font-weight="400" fill="#e6edf3" text-anchor="start" style="font-family:Consolas,Menlo,monospace">read .env</text><rect x="338" y="175" width="114" height="40" rx="20" fill="#ff7b72"/><text x="395" y="202" font-size="19" font-weight="700" fill="#14101f" text-anchor="middle" >block</text></g><g class="p" style="animation-delay:1.6s"><text x="28" y="262" font-size="19" font-weight="400" fill="#e6edf3" text-anchor="start" style="font-family:Consolas,Menlo,monospace">write notes.txt</text><rect x="338" y="235" width="114" height="40" rx="20" fill="#ffd166"/><text x="395" y="262" font-size="19" font-weight="700" fill="#14101f" text-anchor="middle" >ask</text></g></svg>
