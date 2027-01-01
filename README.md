@@ -5,7 +5,7 @@
 </picture>
 </div>
 
-Hi, I'm Tejasv. I study computer science, starting at Georgia Tech in Spring 2027 after Penn State, and graduate in May 2028. **I'm looking for Summer 2027 internships.**
+Hi, I'm Tejasv. I study computer science, starting at Georgia Tech in Spring 2027 after Penn State, and graduate in May 2028. **I'm looking for Summer 2027 internships.** Find me on [LinkedIn](https://www.linkedin.com/in/tejasv-a-5601b9287).
 
 I like building things that help the people around me, and then checking whether they really do.
 
