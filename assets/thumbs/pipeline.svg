@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-label="29 worker crashes and 0 jobs lost in a load test of 1,000 jobs.">
 <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
-.p{animation:pop 7s ease-out infinite both}
-@keyframes pop{0%{opacity:0}10%,100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+
+
+</style>
 <rect width="480" height="300" rx="14" fill="#1f2937"/>
 <text x="28" y="52" font-size="30" font-weight="700" fill="#fff" text-anchor="start">Internship Pipeline</text>
 <text x="28" y="88" font-size="19" font-weight="400" fill="#c9d4e3" text-anchor="start">Job queue written from scratch</text><text x="28" y="182" font-size="84" font-weight="700" fill="#ff8a8a" text-anchor="start">29</text><text x="30" y="218" font-size="21" font-weight="400" fill="#c9d4e3" text-anchor="start">worker crashes</text><text x="268" y="182" font-size="84" font-weight="700" fill="#7ee081" text-anchor="start">0</text><text x="270" y="218" font-size="21" font-weight="400" fill="#c9d4e3" text-anchor="start">jobs lost</text><text x="28" y="270" font-size="17" font-weight="400" fill="#9ca3af" text-anchor="start">Load test: 1,000 jobs, workers killed at random</text></svg>
